@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+<g stroke-linecap="round" stroke-linejoin="round">
+<!-- hanger -->
+<path d="M110 62 C112 40 140 40 150 62 M150 62 C160 40 188 40 190 62" stroke="#4A3B32" stroke-width="4" fill="none"/>
+<path d="M150 40 C148 22 160 14 168 8 M152 30 C140 22 138 14 142 6" stroke="#5E8C4A" stroke-width="4" fill="none"/>
+<!-- page -->
+<path d="M52 78 L248 78 L252 248 C200 262 100 262 48 250Z" fill="#F6EBD3" transform="translate(6,5)"/>
+<path d="M52 78 L248 78 L252 248 C200 262 100 262 48 250Z" fill="none" stroke="#4A3B32" stroke-width="5.5"/>
+<!-- red band -->
+<path d="M46 74 L254 72 L252 118 L48 120Z" fill="#C8372D" transform="translate(3,3)"/>
+<path d="M46 74 L254 72 L252 118 L48 120Z" fill="none" stroke="#4A3B32" stroke-width="5"/>
+<path d="M60 96 L90 96 M110 96 L140 96" stroke="#F6EBD3" stroke-width="4" opacity=".7"/>
+<!-- rings -->
+<path d="M96 66 L96 90 M150 66 L150 90 M204 66 L204 90" stroke="#4A3B32" stroke-width="7"/>
+<!-- text -->
+<text x="150" y="222" font-family="Gelasio, Georgia, serif" font-style="italic" font-weight="700" font-size="100" fill="#4A3B32" text-anchor="middle">5</text>
+<text x="150" y="146" font-family="Gelasio, Georgia, serif" font-style="italic" font-weight="600" font-size="26" fill="#6E6D44" text-anchor="middle">rent due</text>
+<!-- pencil -->
+<g transform="rotate(35 250 240)">
+<rect x="240" y="170" width="16" height="90" fill="#E8B84A" transform="translate(3,3)"/>
+<rect x="240" y="170" width="16" height="90" fill="none" stroke="#4A3B32" stroke-width="4"/>
+<path d="M240 260 L248 284 L256 260Z" fill="#F6EBD3" stroke="#4A3B32" stroke-width="3.5"/>
+</g>
+</g></svg>

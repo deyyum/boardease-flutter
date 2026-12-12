@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M55 200 C48 110 140 50 235 60 C335 72 360 160 340 250 C322 330 220 362 140 340 C84 322 60 262 55 200Z" fill="#E4E2D2"/>
+<!-- steam -->
+<path d="M150 130 C135 112 165 100 150 80 M200 124 C185 106 215 94 200 74 M250 130 C235 112 265 100 250 80" stroke="#9AA0A6" stroke-width="5" fill="none"/>
+<!-- saucer -->
+<ellipse cx="205" cy="298" rx="125" ry="30" fill="#9DB4D3" transform="translate(4,4)"/>
+<ellipse cx="205" cy="298" rx="125" ry="30" fill="none" stroke="#4A3B32" stroke-width="5"/>
+<ellipse cx="205" cy="294" rx="82" ry="16" fill="none" stroke="#4A3B32" stroke-width="3"/>
+<!-- handle -->
+<path d="M290 190 C345 180 350 250 292 258" fill="none" stroke="#E8743A" stroke-width="16"/>
+<path d="M290 190 C345 180 350 250 292 258" fill="none" stroke="#4A3B32" stroke-width="3" stroke-dasharray="1 14"/>
+<!-- cup -->
+<path d="M110 160 L125 270 C128 292 282 292 285 270 L300 160Z" fill="#F6EBD3" transform="translate(5,4)"/>
+<path d="M110 160 L125 270 C128 292 282 292 285 270 L300 160" fill="none" stroke="#4A3B32" stroke-width="5.5"/>
+<path d="M114 200 C170 214 240 214 296 200 L290 232 C240 246 170 246 118 232Z" fill="#C8372D" opacity=".9"/>
+<path d="M130 215 L130 222 M160 222 L160 229 M192 224 L192 231 M224 224 L224 231 M256 222 L256 229" stroke="#F6EBD3" stroke-width="5"/>
+<!-- tea surface -->
+<ellipse cx="205" cy="160" rx="95" ry="20" fill="#7A2E24" stroke="#4A3B32" stroke-width="5.5"/>
+<ellipse cx="190" cy="156" rx="40" ry="6" fill="#A04A38"/>
+<!-- tag -->
+<path d="M150 168 C140 200 130 230 126 262" stroke="#4A3B32" stroke-width="3" fill="none"/>
+<g transform="rotate(-12 110 300)">
+<rect x="62" y="262" width="96" height="56" rx="6" fill="#E8B84A" transform="translate(4,4)"/>
+<rect x="62" y="262" width="96" height="56" rx="6" fill="none" stroke="#4A3B32" stroke-width="4.5"/>
+<text x="110" y="288" font-family="Inter, Open Sans, sans-serif" font-weight="800" font-size="17" fill="#4A3B32" text-anchor="middle">ALL</text>
+<text x="110" y="308" font-family="Inter, Open Sans, sans-serif" font-weight="800" font-size="17" fill="#C8372D" text-anchor="middle">PAID!</text>
+</g>
+<!-- cookie -->
+<circle cx="318" cy="308" r="22" fill="#D9A06F" transform="translate(3,3)"/>
+<circle cx="318" cy="308" r="22" fill="none" stroke="#4A3B32" stroke-width="4"/>
+<circle cx="310" cy="302" r="2.5" fill="#4A3B32"/><circle cx="324" cy="312" r="2.5" fill="#4A3B32"/><circle cx="314" cy="316" r="2.5" fill="#4A3B32"/>
+</g></svg>

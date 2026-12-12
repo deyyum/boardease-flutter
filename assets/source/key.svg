@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M60 210 C45 110 150 40 250 58 C350 76 375 170 345 260 C320 340 210 370 140 340 C85 316 68 262 60 210Z" fill="#E4E2D2"/>
+<g transform="rotate(-28 200 190)">
+<!-- key ring -->
+<circle cx="120" cy="180" r="48" fill="#E8B84A" transform="translate(5,5)"/>
+<circle cx="120" cy="180" r="48" fill="none" stroke="#4A3B32" stroke-width="6"/>
+<circle cx="120" cy="180" r="18" fill="#E4E2D2" stroke="#4A3B32" stroke-width="5"/>
+<!-- shaft + teeth -->
+<path d="M165 170 L300 170 L300 192 L165 192Z" fill="#E8B84A" transform="translate(4,4)"/>
+<path d="M165 170 L300 170 L300 192 L165 192" fill="none" stroke="#4A3B32" stroke-width="5.5"/>
+<path d="M300 192 L300 222 L276 222 L276 192 M258 192 L258 212 L238 212 L238 192" fill="#E8B84A" stroke="#4A3B32" stroke-width="5"/>
+</g>
+<!-- tag -->
+<path d="M150 220 C170 240 190 270 198 296" stroke="#4A3B32" stroke-width="3" fill="none"/>
+<g transform="rotate(14 215 325)">
+<rect x="165" y="292" width="100" height="52" rx="6" fill="#C8372D" transform="translate(4,4)"/>
+<rect x="165" y="292" width="100" height="52" rx="6" fill="none" stroke="#4A3B32" stroke-width="4.5"/>
+<circle cx="177" cy="304" r="4" fill="#F6EBD3" stroke="#4A3B32" stroke-width="2"/>
+<text x="219" y="326" font-family="Inter, Open Sans, sans-serif" font-weight="800" font-size="19" fill="#F6EBD3" text-anchor="middle">VACANT</text>
+</g>
+<!-- plant -->
+<path d="M300 350 L306 318 L334 318 L340 350Z" fill="#C9775A" transform="translate(3,0)"/>
+<path d="M300 350 L306 318 L334 318 L340 350Z" fill="none" stroke="#4A3B32" stroke-width="4"/>
+<path d="M320 318 C306 296 292 298 288 282 C308 280 320 296 320 318Z" fill="#5E8C4A" stroke="#4A3B32" stroke-width="3"/>
+<path d="M320 318 C332 292 348 292 356 276 C334 272 322 294 320 318Z" fill="#6E9A55" stroke="#4A3B32" stroke-width="3"/>
+</g></svg>

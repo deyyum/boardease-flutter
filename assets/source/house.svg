@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M70 260 C60 130 190 50 300 70 C420 90 460 190 440 300 C420 410 300 460 200 440 C110 425 78 350 70 260Z" fill="#E4E2D2"/>
+<!-- tree -->
+<path d="M88 414 L90 335" stroke="#4A3B32" stroke-width="7" fill="none"/>
+<path d="M55 338 C38 272 88 238 116 270 C146 282 140 338 104 350 C78 360 58 354 55 338Z" fill="#6E9A55" transform="translate(5,4)"/>
+<path d="M55 338 C38 272 88 238 116 270 C146 282 140 338 104 350 C78 360 58 354 55 338Z" fill="none" stroke="#4A3B32" stroke-width="4"/>
+<path d="M85 300 C92 290 100 296 104 306" stroke="#4A3B32" stroke-width="3" fill="none"/>
+<!-- house body -->
+<path d="M150 232 L150 412 L395 412 L395 232Z" fill="#F6EBD3" transform="translate(6,5)"/>
+<path d="M150 232 L152 413 L396 410 L393 234Z" fill="none" stroke="#4A3B32" stroke-width="5"/>
+<path d="M152 322 C230 326 320 317 394 322" stroke="#4A3B32" stroke-width="4" fill="none"/>
+<!-- chimney -->
+<path d="M340 170 L340 130 L372 130 L372 196Z" fill="#C9775A" transform="translate(4,3)"/>
+<path d="M340 170 L340 130 L372 130 L372 196" fill="none" stroke="#4A3B32" stroke-width="4.5"/>
+<path d="M356 118 C342 100 372 90 358 70 C350 58 366 48 362 36" stroke="#9AA0A6" stroke-width="4" fill="none"/>
+<!-- roof -->
+<path d="M130 242 L272 120 L414 242Z" fill="#8C8B5A" transform="translate(-5,-3)"/>
+<path d="M130 242 L272 120 L414 242Z" fill="none" stroke="#4A3B32" stroke-width="5.5"/>
+<path d="M175 215 L272 140 M215 232 L286 168" stroke="#6E6D44" stroke-width="3" fill="none"/>
+<!-- attic round window -->
+<circle cx="272" cy="192" r="21" fill="#E8B84A" transform="translate(3,3)"/>
+<circle cx="272" cy="192" r="21" fill="none" stroke="#4A3B32" stroke-width="4.5"/>
+<path d="M272 172 L272 212 M252 192 L292 192" stroke="#4A3B32" stroke-width="3"/>
+<!-- upper windows -->
+<g id="w">
+<rect x="182" y="255" width="50" height="50" rx="3" fill="#E8B84A" transform="translate(4,4)"/>
+<rect x="182" y="255" width="50" height="50" rx="3" fill="none" stroke="#4A3B32" stroke-width="4.5"/>
+<path d="M207 255 L207 305 M182 280 L232 280" stroke="#4A3B32" stroke-width="3"/>
+<path d="M184 257 L184 290 L200 257Z" fill="#C8372D"/>
+</g>
+<use href="#w" x="142"/>
+<!-- lower windows -->
+<g transform="translate(0,82)"><use href="#w"/></g>
+<g transform="translate(142,82)"><use href="#w"/></g>
+<!-- door -->
+<path d="M248 413 L248 340 C248 322 300 322 300 340 L300 413Z" fill="#C9775A" transform="translate(4,0)"/>
+<path d="M246 413 L246 340 C246 322 298 322 298 340 L298 413" fill="none" stroke="#4A3B32" stroke-width="5"/>
+<circle cx="286" cy="380" r="4" fill="#E8B84A" stroke="#4A3B32" stroke-width="2"/>
+<rect x="262" y="344" width="22" height="16" rx="2" fill="#F6EBD3" stroke="#4A3B32" stroke-width="2.5"/>
+<path d="M268 352 L278 352" stroke="#4A3B32" stroke-width="2.5"/>
+<!-- plant pot -->
+<path d="M410 412 L416 376 L442 376 L448 412Z" fill="#C8372D" transform="translate(3,0)"/>
+<path d="M410 412 L416 376 L442 376 L448 412Z" fill="none" stroke="#4A3B32" stroke-width="4"/>
+<path d="M429 376 C415 350 400 352 396 336 C416 334 428 350 429 376Z" fill="#5E8C4A" stroke="#4A3B32" stroke-width="3"/>
+<path d="M429 376 C440 346 458 346 466 330 C444 326 432 348 429 376Z" fill="#6E9A55" stroke="#4A3B32" stroke-width="3"/>
+<!-- ground -->
+<path d="M40 416 C150 408 350 428 470 416" stroke="#4A3B32" stroke-width="5" fill="none"/>
+<!-- cat on step -->
+<path d="M190 412 C185 388 205 378 218 390 C226 380 236 392 232 412Z" fill="#C9C5BC" transform="translate(2,0)"/>
+<path d="M190 412 C185 388 205 378 218 390 C226 380 236 392 232 412" fill="none" stroke="#4A3B32" stroke-width="3.5"/>
+<path d="M200 386 L198 372 L208 380 M214 382 L222 372 L224 386" stroke="#4A3B32" stroke-width="3" fill="none"/>
+</g></svg>
